@@ -1,7 +1,6 @@
 # SemiColon
 LinkedIn Ghostwriter application
-# semicolon
-linkedin ghostwriting application
+
 # LinkedIn Ghostwriter 📝
 
 An AI-powered web app that transforms rough thoughts or articles into 
